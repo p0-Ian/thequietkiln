@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How The Quiet Kiln pottery game handles your work, saved files and support requests.">
+<meta name="theme-color" content="#fbf5e8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; img-src data:; style-src 'unsafe-inline'; form-action 'none'">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Privacy policy · The Quiet Kiln</title>
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: light;
+  --ink: #33271f;
+  --brick: #943921;
+  --sea: #245649;
+  --line: #d8ccb7;
+  --paper: #fbf5e8;
+}
+body {
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5.8vw, 66px);
+  max-width: 1130px;
+  min-height: 100vh;
+  background: radial-gradient(620px 460px at 85% 8%, #f5dfbc77, transparent), var(--paper);
+  color: var(--ink);
+  font:
+    1rem/1.65 system-ui,
+    sans-serif;
+}
+a {
+  color: var(--sea);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+a:hover,
+summary:hover {
+  color: var(--brick);
+}
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--brick);
+  outline-offset: 4px;
+}
+header,
+footer,
+.brand,
+nav,
+.lead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 24px 0;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.brand {
+  gap: 12px;
+  color: var(--ink);
+  font:
+    500 clamp(21px, 3.1vw, 28px)/1.2 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  text-decoration: none;
+}
+.seal {
+  color: var(--brick);
+  width: 38px;
+  height: 40px;
+  transform: rotate(-6deg);
+}
+nav {
+  gap: clamp(16px, 3vw, 34px);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+nav a {
+  padding: 11px 0;
+  text-decoration: none;
+}
+nav a[aria-current] {
+  color: var(--brick);
+  text-decoration: underline;
+  text-underline-offset: 0.42em;
+}
+.lead {
+  gap: 36px;
+  padding: clamp(36px, 6vw, 80px) 0;
+}
+.lead img {
+  border-radius: 23%;
+  height: auto;
+  width: clamp(120px, 19vw, 190px);
+  box-shadow: 0 15px 25px -14px #662c196b;
+  transform: rotate(3deg);
+  margin-right: 3%;
+}
+.label {
+  color: var(--brick);
+  font:
+    700 0.81rem/1.4 ui-monospace,
+    Menlo,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+}
+h1,
+h2 {
+  margin: 0;
+  text-wrap: balance;
+  font:
+    400 1.88rem/1.15 Georgia,
+    serif;
+  letter-spacing: -0.028em;
+}
+h1 {
+  font-size: clamp(2.85rem, 6.1vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.053em;
+}
+p {
+  margin: 0 0 1rem;
+}
+.intro {
+  max-width: 30em;
+  margin: 1.1em 0 0;
+  color: #625043;
+  font-size: clamp(1.04rem, 1.8vw, 1.2rem);
+}
+.columns {
+  display: grid;
+  gap: clamp(34px, 6vw, 78px);
+  grid-template-columns: 1.5fr 1fr;
+}
+.columns section {
+  padding-top: 14px;
+}
+.columns h2 {
+  margin-bottom: 20px;
+}
+details {
+  border-top: 1px solid var(--line);
+}
+details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  font-weight: 630;
+  padding: 17px 0;
+  line-height: 1.45;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: '+';
+  font:
+    400 1.55rem/1 Georgia,
+    serif;
+  color: var(--brick);
+}
+details[open] summary::after {
+  content: '−';
+}
+details p {
+  color: #55443a;
+  margin: 0 0 24px;
+}
+aside {
+  background: #e7ebdb;
+  padding: clamp(26px, 3vw, 40px);
+  border-radius: 18px 18px 52px 18px;
+  align-self: start;
+  color: #243f35;
+}
+aside .email {
+  display: inline-block;
+  padding: 7px 0 12px;
+  margin-bottom: 14px;
+}
+.email {
+  overflow-wrap: anywhere;
+  font-weight: bold;
+}
+aside p:last-child {
+  font-size: 0.94rem;
+  margin-bottom: 0;
+}
+.privacy {
+  max-width: 690px;
+  margin: auto;
+}
+.policy-head {
+  padding: clamp(38px, 6vw, 76px) 0 0;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.policy-head p:last-child {
+  margin: 1.1em 0 2em;
+  color: #625043;
+}
+article h2 {
+  font-size: 1.65rem;
+  margin: 1.2em 0 0.45em;
+}
+.web {
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  color: #5f5148;
+  font-size: 0.94rem;
+}
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: clamp(44px, 6vw, 86px);
+  padding: 23px 0 32px;
+  font-size: 0.9rem;
+  color: #685243;
+}
+footer a {
+  padding: 10px 0;
+}
+@media (max-width: 760px) {
+  .columns {
+    grid-template-columns: 100%;
+  }
+  .lead {
+    gap: 15px;
+    display: grid;
+    grid-template-columns: 1fr min(24vw, 115px);
+  }
+  .lead > div {
+    display: contents;
+  }
+  .lead .intro {
+    grid-column: 1/-1;
+    margin: 8px 0 0;
+  }
+  .lead .label {
+    margin: 0;
+  }
+  .lead img {
+    grid-column: 2;
+    grid-row: 1/3;
+    width: 100%;
+  }
+  h1 {
+    font-size: clamp(2.45rem, 8vw, 3.3rem);
+  }
+  .columns section {
+    padding: 0;
+  }
+}
+@media (max-width: 520px) {
+  header {
+    padding: 15px 0;
+  }
+  .brand {
+    gap: 8px;
+    font-size: 1.29rem;
+  }
+  .seal {
+    width: 29px;
+    height: 32px;
+  }
+  nav {
+    gap: 13px;
+    font-size: 0.84rem;
+  }
+  .label {
+    font-size: 0.73rem;
+  }
+  .lead {
+    grid-template-columns: minmax(0, 1fr) 24vw;
+  }
+}
+@media (max-width: 362px) {
+  header {
+    justify-content: center;
+    flex-direction: column;
+    gap: 1px;
+    padding-bottom: 6px;
+  }
+  nav {
+    gap: 30px;
+  }
+}</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html"><svg class="seal" aria-hidden="true" viewBox="0 0 56 58" fill="none"><path fill="currentColor" d="M3 6 Q4 1 11 2 L49 2Q54 2 54 7 L53 51Q52 56 46 56L8 55Q2 55 2 49Z"/><g stroke="#fff0c9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M10 44 Q12 25 28 24 Q44 24 46 44 Z M21 44V40a7 7 0 0 1 14 0v4 M10 49h35M12 29V17h6v8 M10 17h10"/><path d="M26 19C22 14 31 13 30 7 Q38 13 33 19M8 38h6m27 0h7m-23-8h6"/><path stroke-width="1.6" d="M40 10v9m-5-4h10"/></g></svg>The Quiet Kiln</a>
+  <nav aria-label="Main"><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+</header>
+
+<main id="main" class="privacy">
+  <div class="policy-head">
+    <p class="label">The Quiet Kiln · iPhone and iPad</p>
+    <h1>Privacy policy</h1>
+    <p>Updated December 17, 2026</p>
+  </div>
+  <article>
+    <section><h2>Your studio</h2><p>The Quiet Kiln works offline. The game has no accounts, advertising, analytics or tracking. Neither the developer nor any third party collects data through the game.</p></section>
+<section><h2>What stays here</h2><p>Your pots, the names you give them, unfinished work, village progress and settings are saved on this device. Your device backup may include them, depending on your settings.</p></section>
+<section><h2>Files and sharing</h2><p>You choose which files to open, save or share. An export may include a piece’s name, its design or your shelf. The game sends nothing to the developer. The app or service you choose handles your copy under its own privacy policy.</p></section>
+<section><h2>Removing work</h2><p>Open a pot on My shelf and choose Remove. To clear all local game data, delete the app from your device. Files you exported, shared or backed up are separate. Delete those copies wherever you saved them.</p></section>
+<section><h2>Questions</h2><p>If you email support, we use your address and the details you send to answer you. You can ask us to delete that correspondence. We cannot see your studio.</p></section>
+    <p>For game support or a privacy request, contact Ian Ahl at <a class="email" href="mailto:Ian.ahl@tekdefense.com?subject=The%20Quiet%20Kiln%20support">Ian.ahl@tekdefense.com</a>.</p>
+    <section class="web"><h2>About this website</h2>
+      <p>These two pages are hosted on <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details. These pages have no advertising or analytics scripts. Playing the game does not open this site.</p>
+    </section>
+  </article>
+</main>
+<footer><span>© 2026 Ian Ahl</span><a href="index.html">Game support</a></footer>
+</body>
+</html>
